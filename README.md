@@ -17,4 +17,4 @@ A trial Unity 3D scene.
 - Free fly camera to explore the scene
 
 ## 🎥 Demo Video
-[Click here to watch the demo](https://github.com/Rajat_Kush/TrialVRSim/blob/main/VRVehicleSim.mp4)
+[Click here to watch the demo](https://github.com/Rajat-Kush/TrialVRSim/blob/main/VRVehicleSim.mp4)
